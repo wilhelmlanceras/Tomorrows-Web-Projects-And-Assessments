@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Study Timer</h1>
+        <p id="timer" aria-live="off">1:00</p>
+        <label>Session length (minutes)
+            <input id="minutes" type="number" min="1" max="180" value="1">
+        </label>
+        <div class="row">
+            <button id="startBtn">Start</button>
+            <button id="stopBtn" class="secondary" disabled>Turn off</button>
+        </div>
+        <p id="status" class="line" role="status"></p>
+        <p id="notifyMsg" class="line" role="status"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
